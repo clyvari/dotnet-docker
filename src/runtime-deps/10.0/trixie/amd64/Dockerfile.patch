@@ -1,0 +1,19 @@
+diff --git a/src/runtime-deps/10.0/trixie/amd64/Dockerfile b/src/runtime-deps/10.0/trixie/amd64/Dockerfile
+index 1be944607..7f09b565f 100644
+--- a/src/runtime-deps/10.0/trixie/amd64/Dockerfile
++++ b/src/runtime-deps/10.0/trixie/amd64/Dockerfile
+@@ -1,4 +1,4 @@
+-FROM ubuntu.azurecr.io/ubuntu:noble
++FROM docker.io/amd64/debian:trixie-slim
+ 
+ ENV \
+     # UID of the non-root user 'app'
+@@ -15,7 +15,7 @@ RUN apt-get update \
+         # .NET dependencies
+         libc6 \
+         libgcc-s1 \
+-        libicu74 \
++        libicu76 \
+         libssl3t64 \
+         libstdc++6 \
+         tzdata \
