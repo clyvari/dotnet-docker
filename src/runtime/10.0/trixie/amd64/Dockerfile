@@ -4,7 +4,7 @@ ARG REPO=localhost/dotnet/runtime-deps
 FROM docker.io/amd64/buildpack-deps:trixie-curl AS installer
 
 # Retrieve .NET Runtime
-RUN dotnet_version=10.0.0 \
+RUN dotnet_version=10.0.2 \
     && curl --fail --show-error --location \
         --remote-name https://builds.dotnet.microsoft.com/dotnet/Runtime/$dotnet_version/dotnet-runtime-$dotnet_version-linux-x64.tar.gz \
         --remote-name https://builds.dotnet.microsoft.com/dotnet/Runtime/$dotnet_version/dotnet-runtime-$dotnet_version-linux-x64.tar.gz.sha512 \
@@ -17,10 +17,10 @@ RUN dotnet_version=10.0.0 \
 
 
 # .NET runtime image
-FROM $REPO:10.0.0-trixie-amd64
+FROM $REPO:10.0.2-trixie-amd64
 
 # .NET Runtime version
-ENV DOTNET_VERSION=10.0.0
+ENV DOTNET_VERSION=10.0.2
 
 COPY --from=installer ["/dotnet", "/usr/share/dotnet"]
 

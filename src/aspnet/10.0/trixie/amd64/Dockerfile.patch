@@ -2,7 +2,7 @@ diff --git a/src/aspnet/10.0/trixie/amd64/Dockerfile b/src/aspnet/10.0/trixie/am
 index f0a6318fb..29d282d1d 100644
 --- a/src/aspnet/10.0/trixie/amd64/Dockerfile
 +++ b/src/aspnet/10.0/trixie/amd64/Dockerfile
-@@ -1,7 +1,7 @@
+@@ -1,6 +1,6 @@
 -ARG REPO=mcr.microsoft.com/dotnet/runtime
 +ARG REPO=localhost/dotnet/runtime
  
@@ -11,13 +11,11 @@ index f0a6318fb..29d282d1d 100644
 +FROM docker.io/amd64/buildpack-deps:trixie-curl AS installer
  
  # Retrieve ASP.NET Core
- RUN aspnetcore_version=10.0.0 \
-@@ -17,7 +17,7 @@ RUN aspnetcore_version=10.0.0 \
+@@ -17,6 +17,6 @@
  
  
  # ASP.NET Core image
--FROM $REPO:10.0.0-noble-amd64
-+FROM $REPO:10.0.0-trixie-amd64
+-FROM $REPO:10.0.2-noble-amd64
++FROM $REPO:10.0.2-trixie-amd64
  
  # ASP.NET Core version
- ENV ASPNET_VERSION=10.0.0

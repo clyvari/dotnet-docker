@@ -2,7 +2,7 @@ diff --git a/src/sdk/10.0/trixie/amd64/Dockerfile b/src/sdk/10.0/trixie/amd64/Do
 index ea19e082c..15058bc2c 100644
 --- a/src/sdk/10.0/trixie/amd64/Dockerfile
 +++ b/src/sdk/10.0/trixie/amd64/Dockerfile
-@@ -1,6 +1,6 @@
+@@ -1,5 +1,5 @@
 -ARG REPO=mcr.microsoft.com/dotnet/aspnet
 +ARG REPO=localhost/dotnet/aspnet
  # Installer image
@@ -10,13 +10,12 @@ index ea19e082c..15058bc2c 100644
 +FROM docker.io/amd64/buildpack-deps:trixie-curl AS installer
  
  # Install .NET SDK
- RUN dotnet_sdk_version=10.0.100 \
-@@ -16,7 +16,7 @@ RUN dotnet_sdk_version=10.0.100 \
+@@ -16,7 +16,7 @@
  
  
  # .NET SDK image
--FROM $REPO:10.0.0-noble-amd64
-+FROM $REPO:10.0.0-trixie-amd64
+-FROM $REPO:10.0.2-noble-amd64
++FROM $REPO:10.0.2-trixie-amd64
  
  ENV \
      # Do not generate certificate

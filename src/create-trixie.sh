@@ -23,9 +23,9 @@ function update-image()
     cp  "${ubuntuPath}/Dockerfile" "${debianPath}/Dockerfile"
     git apply --verbose "${debianPath}/Dockerfile.patch"
     podman build "${debianPath}" \
-           --tag "dotnet/${imgName}:${DOTNET_VERSION}.0-${DEBIAN_VERSION}-${ARCHITECTURE}" \
-           --tag "dotnet/${imgName}:${DOTNET_VERSION}.0-${DEBIAN_VERSION}" \
-           --tag "dotnet/${imgName}:${DOTNET_VERSION}.0" \
+           --tag "dotnet/${imgName}:${DOTNET_VERSION}.2-${DEBIAN_VERSION}-${ARCHITECTURE}" \
+           --tag "dotnet/${imgName}:${DOTNET_VERSION}.2-${DEBIAN_VERSION}" \
+           --tag "dotnet/${imgName}:${DOTNET_VERSION}.2" \
            --tag "dotnet/${imgName}:${DOTNET_VERSION}" \
            --tag "dotnet/${imgName}:10" \
            --tag "dotnet/${imgName}:latest"
