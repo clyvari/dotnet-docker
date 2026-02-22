@@ -14,8 +14,8 @@ index ea19e082c..15058bc2c 100644
  
  
  # .NET SDK image
--FROM $REPO:10.0.2-noble-amd64
-+FROM $REPO:10.0.2-trixie-amd64
+-FROM $REPO:10.0.3-noble-amd64
++FROM $REPO:10.0.3-trixie-amd64
  
  ENV \
      # Do not generate certificate
@@ -24,7 +24,7 @@ index ea19e082c..15058bc2c 100644
      NUGET_XMLDOC_MODE=skip \
      # PowerShell telemetry for docker image usage
 -    POWERSHELL_DISTRIBUTION_CHANNEL=PSDocker-DotnetSDK-Ubuntu-24.04 \
-+    POWERSHELL_DISTRIBUTION_CHANNEL=PSDocker-DotnetSDK-Debian-13.2 \
++    POWERSHELL_DISTRIBUTION_CHANNEL=PSDocker-DotnetSDK-Debian-13.3 \
      # Workaround for https://github.com/PowerShell/PowerShell/issues/20685
      DOTNET_ROLL_FORWARD=Major
  

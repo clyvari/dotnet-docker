@@ -1,4 +1,4 @@
-FROM docker.io/amd64/debian:trixie-slim
+FROM docker.io/amd64/debian:13.3-slim
 
 ENV \
     # UID of the non-root user 'app'

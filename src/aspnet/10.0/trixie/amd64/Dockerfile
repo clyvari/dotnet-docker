@@ -4,7 +4,7 @@ ARG REPO=localhost/dotnet/runtime
 FROM docker.io/amd64/buildpack-deps:trixie-curl AS installer
 
 # Retrieve ASP.NET Core
-RUN aspnetcore_version=10.0.2 \
+RUN aspnetcore_version=10.0.3 \
     && curl --fail --show-error --location \
         --remote-name https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/$aspnetcore_version/aspnetcore-runtime-$aspnetcore_version-linux-x64.tar.gz \
         --remote-name https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/$aspnetcore_version/aspnetcore-runtime-$aspnetcore_version-linux-x64.tar.gz.sha512 \
@@ -17,9 +17,9 @@ RUN aspnetcore_version=10.0.2 \
 
 
 # ASP.NET Core image
-FROM $REPO:10.0.2-trixie-amd64
+FROM $REPO:10.0.3-trixie-amd64
 
 # ASP.NET Core version
-ENV ASPNET_VERSION=10.0.2
+ENV ASPNET_VERSION=10.0.3
 
 COPY --from=installer ["/dotnet", "/usr/share/dotnet"]

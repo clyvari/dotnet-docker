@@ -15,8 +15,8 @@ index 87dfdc9bb..62f6995b7 100644
  
  
  # .NET runtime image
--FROM $REPO:10.0.2-noble-amd64
-+FROM $REPO:10.0.2-trixie-amd64
+-FROM $REPO:10.0.3-noble-amd64
++FROM $REPO:10.0.3-trixie-amd64
  
  # .NET Runtime version
  

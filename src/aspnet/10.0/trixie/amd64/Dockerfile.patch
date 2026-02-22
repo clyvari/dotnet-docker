@@ -15,7 +15,7 @@ index f0a6318fb..29d282d1d 100644
  
  
  # ASP.NET Core image
--FROM $REPO:10.0.2-noble-amd64
-+FROM $REPO:10.0.2-trixie-amd64
+-FROM $REPO:10.0.3-noble-amd64
++FROM $REPO:10.0.3-trixie-amd64
  
  # ASP.NET Core version
